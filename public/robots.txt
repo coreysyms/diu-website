@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /submit-solution/
+Disallow: /preview/
+Disallow: /latest/preview/
+Disallow: /submit-solution-test/
+Disallow: /onboarding
+Disallow: /onboarding/
+Disallow: /range-handshake
+Disallow: /range-handshake/
